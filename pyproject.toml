@@ -22,8 +22,8 @@ dependencies = [
     # Packages under the PyGfx umbrella.
     # For some of these we set an upper bound because (for now) they regularly break their API.
     # Packages that depend on PyGfx should not set an upper bound on e.g. wgpu, unless really needed!
-    "rendercanvasdawn >= 3.1.2",
-    "wgpudawn >= 0.33.0",
+    "rendercanvasdawn >= 3.1.2.1",
+    "wgpudawn >= 0.33.0.1",
     "pylinalg >=0.6.8,<0.7.0",
     # External dependencies
     "numpy>=2.1", # Introduces np.reshape's copy kwarg

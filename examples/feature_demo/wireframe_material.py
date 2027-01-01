@@ -11,12 +11,12 @@ not of equal thickness.
 # sphinx_gallery_pygfx_test = 'run'
 
 import numpy as np
-import wgpu
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
-from pygfx.renderers.wgpu import Binding, register_wgpu_render_function
-from pygfx.resources import Buffer
-from pygfx.renderers.wgpu.shaders.meshshader import BaseShader
+import wgpudawn as wgpu
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu import Binding, register_wgpu_render_function
+from pygfxdawn.resources import Buffer
+from pygfxdawn.renderers.wgpu.shaders.meshshader import BaseShader
 
 
 class WireframeMaterial(gfx.Material):

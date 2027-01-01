@@ -2,15 +2,15 @@ import os
 import sys
 import subprocess
 
-import wgpu
+import wgpudawn as wgpu
 import pytest
-import pygfx as gfx
+import pygfxdawn as gfx
 
 from .testutils import can_use_wgpu_lib
 
 
 def test_shared_object_not_created_at_import():
-    code = "import pygfx; print(pygfx.renderers.wgpu.engine.shared.Shared._instance)"
+    code = "import pygfxdawn; print(pygfxdawn.renderers.wgpu.engine.shared.Shared._instance)"
     p = subprocess.run(
         [
             sys.executable,
@@ -25,7 +25,7 @@ def test_shared_object_not_created_at_import():
 
     print(result)
     assert result.endswith("None")
-    # If this fails, either the test is broken, or pygfx calls get_shared()
+    # If this fails, either the test is broken, or pygfxdawn calls get_shared()
     # at import-time somewhere, which we don't want to do.
 
 

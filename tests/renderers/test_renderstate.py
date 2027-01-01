@@ -1,12 +1,12 @@
 import gc
 
-import wgpu
-import pygfx as gfx
-from pygfx.renderers.wgpu.engine.renderstate import (
+import wgpudawn as wgpu
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu.engine.renderstate import (
     get_renderstate,
     _renderstate_instance_cache as renderstate_cache,
 )
-from pygfx.renderers.wgpu.engine.renderer import FlatScene
+from pygfxdawn.renderers.wgpu.engine.renderer import FlatScene
 
 
 from ..testutils import can_use_wgpu_lib

@@ -12,6 +12,10 @@ concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  GIT_OWNER: ${{ github.repository_owner }}
+  GIT_REF: ${{ github.head_ref || github.ref_name }}
+
 jobs:
 
   lint-build:
@@ -22,11 +26,12 @@ jobs:
     - name: Set up Python
       uses: actions/setup-python@v5
       with:
-        python-version: 3.13
+        python-version: "3.14"
     - name: Install dependencies
       run: |
           python -m pip install --upgrade pip
           pip install ruff slotscheck
+          .github/install_siblings.sh rendercanvasdawn
           pip install -e .
     - name: Ruff lint
       run: |
@@ -36,7 +41,7 @@ jobs:
           ruff format --check .
     - name: slotscheck
       run: |
-          slotscheck -m pygfx --no-strict-imports
+          slotscheck -m pygfxdawn --no-strict-imports
 
   docs-build:
     name: Docs
@@ -47,7 +52,7 @@ jobs:
     - name: Set up Python
       uses: actions/setup-python@v5
       with:
-        python-version: 3.13
+        python-version: "3.14"
     - name: Install llvmpipe and lavapipe for offscreen canvas
       run: |
         sudo apt-get update -y -qq
@@ -55,6 +60,7 @@ jobs:
     - name: Install dev dependencies
       run: |
         python -m pip install --upgrade pip
+        .github/install_siblings.sh rendercanvasdawn
         pip install -U -e .[docs]
     - name: Build docs
       run: |
@@ -69,15 +75,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: Test py311
-            os: ubuntu-latest
-            pyversion: '3.11'
-          - name: Test py312
-            os: ubuntu-latest
-            pyversion: '3.12'
-          - name: Test py313
-            os: ubuntu-latest
-            pyversion: '3.13'
           - name: Test py314
             os: ubuntu-latest
             pyversion: '3.14'
@@ -95,8 +92,9 @@ jobs:
     - name: Install package and dev dependencies
       run: |
         python -m pip install --upgrade pip
+        .github/install_siblings.sh rendercanvasdawn
         pip install .[tests]
-        rm -r pygfx
+        rm -r pygfxdawn
     - name: Unit tests
       run: |
         pytest -v tests
@@ -111,16 +109,17 @@ jobs:
     - name: Set up Python
       uses: actions/setup-python@v5
       with:
-        python-version: 3.13
+        python-version: "3.14"
     - name: Install package and dev dependencies
       run: |
         python -m pip install --upgrade pip
+        .github/install_siblings.sh rendercanvasdawn
         pip install -U .
         pip install pytest psutil pyinstaller
     - name: Unit tests
       run: |
         pushd $HOME
-        pytest -v --pyargs pygfx.__pyinstaller
+        pytest -v --pyargs pygfxdawn.__pyinstaller
 
   test-examples-build:
     name: Test examples ${{ matrix.pyversion }}
@@ -130,8 +129,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: ubuntu-latest
-            pyversion: '3.11'
           - os: ubuntu-latest
             pyversion: '3.14'
     steps:
@@ -147,10 +144,11 @@ jobs:
     - name: Install dev dependencies
       run: |
         python -m pip install --upgrade pip
+        .github/install_siblings.sh rendercanvasdawn
         pip install -e .[examples]
     - name: Show wgpu backend
       run: |
-        python -c "import pygfx; print(pygfx.__version__)"
+        python -c "import pygfxdawn; print(pygfxdawn.__version__)"
         python -c "from examples.tests.testutils import adapter; print(adapter.info)"
     - name: Test examples
       env:

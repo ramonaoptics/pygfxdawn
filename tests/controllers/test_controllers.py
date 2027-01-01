@@ -2,8 +2,8 @@ import numpy as np
 import pylinalg as la
 import pytest
 
-from rendercanvas.offscreen import RenderCanvas
-import pygfx as gfx
+from rendercanvasdawn.offscreen import RenderCanvas
+import pygfxdawn as gfx
 
 
 @pytest.mark.parametrize(

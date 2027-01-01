@@ -12,8 +12,8 @@ mode.
 # sphinx_gallery_pygfx_test = 'run'
 
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import pylinalg as la
 
 canvas = RenderCanvas(size=(1000, 800))

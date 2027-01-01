@@ -1,4 +1,4 @@
-from pygfx.utils import array_from_shadertype
+from pygfxdawn.utils import array_from_shadertype
 
 
 def test_array_from_shadertype_scalar():

@@ -22,7 +22,7 @@ interpolation is used to sample the texture.
 The example allows users zoom in and out of the scene to study the
 differences between the results of both provided methods.
 
-We encourage users of pygfx to study each Object, Material, Geometry and Shader
+We encourage users of pygfxdawn to study each Object, Material, Geometry and Shader
 to better understand how they can adapt the provided classes to their needs.
 """
 
@@ -31,8 +31,8 @@ to better understand how they can adapt the provided classes to their needs.
 
 import imageio.v3 as iio
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 canvas_size = 512 * 2 + 50, 512 + 100

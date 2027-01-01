@@ -18,10 +18,10 @@ It demonstrates:
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'run'
 
-import wgpu
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
-from pygfx.renderers.wgpu import (
+import wgpudawn as wgpu
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu import (
     Binding,
     BaseShader,
     register_wgpu_render_function,

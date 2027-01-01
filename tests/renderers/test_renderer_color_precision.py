@@ -6,12 +6,12 @@ from types import SimpleNamespace
 
 import numpy as np
 import pytest
-import wgpu
+import wgpudawn as wgpu
 
-import pygfx as gfx
-from pygfx.renderers.wgpu.engine.blender import Blender
-from pygfx.renderers.wgpu.engine.effectpasses import CopyPass
-from rendercanvas.offscreen import RenderCanvas
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu.engine.blender import Blender
+from pygfxdawn.renderers.wgpu.engine.effectpasses import CopyPass
+from rendercanvasdawn.offscreen import RenderCanvas
 
 from ..testutils import can_use_wgpu_lib
 
@@ -146,7 +146,7 @@ def test_color_precision_shared_scene(alpha_mode, floating_precision="float16"):
 
 @pytest.mark.parametrize("missing", ["float32-blendable", "float32-filterable"])
 def test_float32_requires_features(monkeypatch, missing):
-    from pygfx.renderers.wgpu.engine import blender
+    from pygfxdawn.renderers.wgpu.engine import blender
 
     features = {"float32-blendable", "float32-filterable"} - {missing}
     shared = SimpleNamespace(device=SimpleNamespace(features=features))
@@ -169,12 +169,12 @@ def test_float32_rendering(ppaa):
     # Feature selection must precede the first renderer. Isolate it from tests
     # that have already created the shared device with the default features.
     code = f"""
-import pygfx as gfx
+import pygfxdawn as gfx
 gfx.renderers.wgpu.enable_wgpu_features('float32-blendable', 'float32-filterable')
 from tests.renderers.test_renderer_color_precision import (
     test_color_precision_render, test_color_precision_shared_scene,
 )
-from pygfx.renderers.wgpu.engine.blender import Blender
+from pygfxdawn.renderers.wgpu.engine.blender import Blender
 floating = Blender(color_precision='float32')
 assert floating.texture_info['color']['format'] == 'rgba32float'
 assert floating.texture_info['altcolor']['format'] == 'rgba32float'

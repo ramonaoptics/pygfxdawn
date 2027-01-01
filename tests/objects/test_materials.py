@@ -1,11 +1,11 @@
-import pygfx
+import pygfxdawn
 
 
 # Collect materials
 material_classes = []
-for name in dir(pygfx.materials):
-    val = getattr(pygfx.materials, name)
-    if isinstance(val, type) and issubclass(val, pygfx.Material):
+for name in dir(pygfxdawn.materials):
+    val = getattr(pygfxdawn.materials, name)
+    if isinstance(val, type) and issubclass(val, pygfxdawn.Material):
         material_classes.append(val)
 
 
@@ -28,7 +28,7 @@ def test_uniform_types_uniform_type():
 
 
 def test_automatic_props():
-    m = pygfx.Material(alpha_mode="auto")
+    m = pygfxdawn.Material(alpha_mode="auto")
 
     # Default case for 'auto'
     assert not m.depth_write_is_set

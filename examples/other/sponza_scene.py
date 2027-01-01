@@ -17,8 +17,8 @@ in this directory, or *any* of its parent directories.
 
 from pathlib import Path
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 # Find assets directory

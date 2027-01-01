@@ -1,8 +1,8 @@
 """Test that data can be accessed."""
 
 import os
-from pygfx.utils import get_resources_dir
-from pygfx.renderers.wgpu import load_wgsl
+from pygfxdawn.utils import get_resources_dir
+from pygfxdawn.renderers.wgpu import load_wgsl
 
 
 def test_can_load_wgsl():

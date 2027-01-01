@@ -17,8 +17,8 @@ Show an image with four different colormaps.
 # sphinx_gallery_pygfx_test = 'compare'
 
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 renderer = gfx.renderers.WgpuRenderer(RenderCanvas(size=(600, 600)))

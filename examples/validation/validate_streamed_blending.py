@@ -15,10 +15,10 @@ are rendered one at a time, each in their own pass.
 # sphinx_gallery_pygfx_test = 'compare'
 
 import imageio.v3 as iio
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
-# from rendercanvas.offscreen import RenderCanvas, loop
-import pygfx as gfx
+# from rendercanvasdawn.offscreen import RenderCanvas, loop
+import pygfxdawn as gfx
 import numpy as np
 
 canvas = RenderCanvas()

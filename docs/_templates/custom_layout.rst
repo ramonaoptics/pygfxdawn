@@ -12,7 +12,7 @@
 
 .. autofunction:: {{ objname }}
 
-.. minigallery:: pygfx.{{ objname }}
+.. minigallery:: pygfxdawn.{{ objname }}
     :add-heading: Examples
     :heading-level: ^
 
@@ -23,7 +23,7 @@
     :show-inheritance:
     :member-order: bysource
 
-.. minigallery:: pygfx.{{ objname }}
+.. minigallery:: pygfxdawn.{{ objname }}
     :add-heading: Examples
 
 {% else %}

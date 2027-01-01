@@ -14,9 +14,9 @@ justification of text anchored to the center of the screen.
 
 import os
 
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 scene = gfx.Scene()
 scene.add(gfx.Background.from_color("#fff", "#000"))
@@ -26,7 +26,7 @@ demo_text = """
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, etc.
 Bonjour World Olá
 مرحبا بالعالم
-pygfx
+pygfxdawn
 last lyne
 """.strip()
 
@@ -65,7 +65,7 @@ else:
     text = (
         "Lorem ipsum\n"
         "Bonjour World Olá\n"  # some text that isn't equal in line
-        "pygfx\n"  # a line with exactly 1 word
+        "pygfxdawn\n"  # a line with exactly 1 word
         "last line"
     )
 

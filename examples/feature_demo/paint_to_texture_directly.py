@@ -13,9 +13,9 @@ texture is manipilated directly using ``send_data()``.
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'run'
 
-import wgpu
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+import wgpudawn as wgpu
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import numpy as np
 
 renderer = gfx.renderers.WgpuRenderer(RenderCanvas())

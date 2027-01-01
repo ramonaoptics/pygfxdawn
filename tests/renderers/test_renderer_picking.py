@@ -2,9 +2,9 @@
 Test render-based picking.
 """
 
-import pygfx as gfx
+import pygfxdawn as gfx
 import numpy as np
-import wgpu
+import wgpudawn as wgpu
 
 render_tex = gfx.Texture(
     dim=2, size=(100, 100, 1), format=wgpu.TextureFormat.rgba8unorm
@@ -17,7 +17,7 @@ def test_render_picking_simple():
     debug = False
 
     if debug:
-        from rendercanvas.auto import RenderCanvas, loop
+        from rendercanvasdawn.auto import RenderCanvas, loop
 
         renderer = gfx.WgpuRenderer(RenderCanvas())
     else:

@@ -17,11 +17,11 @@ image with no background subtraction.
 
 import imageio.v3 as iio
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
-from pygfx.renderers.wgpu import register_wgpu_render_function
-from pygfx.renderers.wgpu.shaders.imageshader import ImageShader
-from wgpu.utils.imgui import ImguiRenderer
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu import register_wgpu_render_function
+from pygfxdawn.renderers.wgpu.shaders.imageshader import ImageShader
+from wgpudawn.utils.imgui import ImguiRenderer
 from imgui_bundle import imgui
 
 

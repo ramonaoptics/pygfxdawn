@@ -1,4 +1,4 @@
-from pygfx.utils.text import tokenize_markdown, tokenize_text
+from pygfxdawn.utils.text import tokenize_markdown, tokenize_text
 
 
 def test_tokenize_text():

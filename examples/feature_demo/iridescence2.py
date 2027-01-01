@@ -12,8 +12,8 @@ from time import perf_counter
 import numpy as np
 
 import imageio.v3 as iio
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 # Init
 canvas = RenderCanvas(size=(640, 480), title="Iridescence2")

@@ -2,7 +2,7 @@ import time
 
 from pytest import raises
 
-from pygfx.utils.text import font_manager, FontManager, FontProps, FontFile
+from pygfxdawn.utils.text import font_manager, FontManager, FontProps, FontFile
 
 
 def test_font_props():

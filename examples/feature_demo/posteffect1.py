@@ -9,9 +9,9 @@ Example post-processing effects, showing builtin effects.
 # sphinx_gallery_pygfx_test = 'run'
 
 import imageio.v3 as iio
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
-from pygfx.renderers.wgpu import NoisePass, FogPass, DDAAPass
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu import NoisePass, FogPass, DDAAPass
 
 canvas = RenderCanvas(update_mode="continuous")
 renderer = gfx.renderers.WgpuRenderer(canvas)

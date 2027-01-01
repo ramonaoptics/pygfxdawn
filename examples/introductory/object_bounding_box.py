@@ -31,7 +31,7 @@ except NameError:
 # sphinx_gallery_pygfx_test = 'run'
 
 import trimesh
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 

@@ -1,8 +1,8 @@
 import gc
 import weakref
 
-from pygfx import Scene, WorldObject
-from pygfx.objects._events import EventTarget, Event, PointerEvent, RootEventHandler
+from pygfxdawn import Scene, WorldObject
+from pygfxdawn.objects._events import EventTarget, Event, PointerEvent, RootEventHandler
 
 
 class Node(EventTarget):

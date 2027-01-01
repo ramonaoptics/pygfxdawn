@@ -10,7 +10,7 @@ And we parse the gfx scene to work with it.
 # sphinx_gallery_pygfx_test = 'off'
 
 import numpy as np
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 class Sphere(np.ndarray):

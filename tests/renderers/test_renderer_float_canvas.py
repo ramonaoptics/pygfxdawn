@@ -5,10 +5,10 @@ import sys
 
 import numpy as np
 import pytest
-import wgpu
-from rendercanvas.offscreen import RenderCanvas
+import wgpudawn as wgpu
+from rendercanvasdawn.offscreen import RenderCanvas
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 from ..testutils import can_use_wgpu_lib
 
@@ -77,7 +77,7 @@ def test_float32_canvas_output(gamma):
     # Enable optional features before creating the shared device, independently
     # of other tests that use a device configured with the default features.
     code = f"""
-import pygfx as gfx
+import pygfxdawn as gfx
 gfx.renderers.wgpu.enable_wgpu_features('float32-blendable', 'float32-filterable')
 from tests.renderers.test_renderer_float_canvas import _check_canvas_output
 _check_canvas_output('rgba-f32', {gamma!r})

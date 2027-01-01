@@ -12,8 +12,8 @@ Show meshes with 1D, 2D, and 3D colormaps, and per-vertex colors too.
 # sphinx_gallery_pygfx_test = 'compare'
 
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import pylinalg as la
 
 

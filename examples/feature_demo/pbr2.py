@@ -13,9 +13,9 @@ import math
 from time import perf_counter
 
 import imageio.v3 as iio
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 # Init

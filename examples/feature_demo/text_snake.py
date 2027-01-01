@@ -16,8 +16,8 @@ blocks move in a wave.
 
 from time import perf_counter
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import numpy as np
 
 

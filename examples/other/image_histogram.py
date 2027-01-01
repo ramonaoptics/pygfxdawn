@@ -4,7 +4,7 @@ Image Histogram Analysis
 
 Compute the histogram of an image, on the GPU, using compute shaders.
 
-Note that the `` pygfx.utils.compute.ComputeShader`` is experimental
+Note that the `` pygfxdawn.utils.compute.ComputeShader`` is experimental
 and can change/move in the future.
 """
 
@@ -13,13 +13,13 @@ and can change/move in the future.
 
 import numpy as np
 import imageio.v3 as iio
-from rendercanvas.auto import RenderCanvas, loop
-import wgpu
-from wgpu.utils.imgui import ImguiRenderer
+from rendercanvasdawn.auto import RenderCanvas, loop
+import wgpudawn as wgpu
+from wgpudawn.utils.imgui import ImguiRenderer
 from imgui_bundle import imgui
 
-import pygfx as gfx
-from pygfx.utils.compute import ComputeShader
+import pygfxdawn as gfx
+from pygfxdawn.utils.compute import ComputeShader
 
 
 # Get list of available standard images

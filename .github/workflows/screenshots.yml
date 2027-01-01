@@ -10,6 +10,10 @@ concurrency:
   group: screenshots-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  GIT_OWNER: ${{ github.repository_owner }}
+  GIT_REF: ${{ github.head_ref || github.ref_name }}
+
 jobs:
   screenshots:
     name: Regenerate
@@ -19,7 +23,7 @@ jobs:
     - name: Set up Python
       uses: actions/setup-python@v5
       with:
-        python-version: 3.13
+        python-version: "3.14"
     - name: Install llvmpipe and lavapipe for offscreen canvas
       run: |
         sudo apt-get update -y -qq
@@ -27,6 +31,7 @@ jobs:
     - name: Install dev dependencies
       run: |
         python -m pip install --upgrade pip
+        .github/install_siblings.sh rendercanvasdawn
         pip install -e .[examples]
     - name: Regenerate screenshots
       run: |

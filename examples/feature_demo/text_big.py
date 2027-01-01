@@ -8,9 +8,9 @@ Render 10 paragraphs of Lorem ipsum.
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'run'
 
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 canvas = RenderCanvas(

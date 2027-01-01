@@ -13,7 +13,7 @@ Setting aa to True improves the quality of the text rendering.
 
 from time import perf_counter
 
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 

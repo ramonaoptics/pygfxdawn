@@ -1,7 +1,7 @@
 import gc
 import weakref
 
-from pygfx.utils.weak import WeakAssociativeContainer
+from pygfxdawn.utils.weak import WeakAssociativeContainer
 
 
 class Foo:

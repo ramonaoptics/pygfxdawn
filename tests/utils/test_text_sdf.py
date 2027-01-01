@@ -1,7 +1,7 @@
 import time
 import numpy as np
-from pygfx.utils.text._sdf import generate_glyph
-from pygfx.utils.text import font_manager, shape_text, glyph_atlas
+from pygfxdawn.utils.text._sdf import generate_glyph
+from pygfxdawn.utils.text import font_manager, shape_text, glyph_atlas
 
 
 def test_generate_glyph():

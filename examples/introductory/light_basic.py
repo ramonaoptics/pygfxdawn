@@ -13,8 +13,8 @@ This example shows a cube with MeshPhongMaterial illuminated by a point light an
 import time
 import numpy as np
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import pylinalg as la
 
 renderer = gfx.renderers.WgpuRenderer(RenderCanvas())

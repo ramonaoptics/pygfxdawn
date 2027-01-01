@@ -1,4 +1,4 @@
-from pygfx.utils import ReadOnlyDict
+from pygfxdawn.utils import ReadOnlyDict
 import pytest
 
 

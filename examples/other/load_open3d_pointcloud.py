@@ -19,7 +19,7 @@ from pathlib import Path
 
 import numpy as np
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 try:
     # modify this line if your model is located elsewhere
@@ -67,7 +67,7 @@ def create_example_point_cloud() -> o3d.geometry.PointCloud:
 
 open3d_point_cloud = create_example_point_cloud()
 
-# create pygfx scene
+# create pygfxdawn scene
 scene = gfx.Scene()
 scene.add(gfx.AmbientLight(), gfx.DirectionalLight())
 

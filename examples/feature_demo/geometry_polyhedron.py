@@ -8,7 +8,7 @@ Example showing multiple rotating polyhedrons.
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'run'
 
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 group = gfx.Group()

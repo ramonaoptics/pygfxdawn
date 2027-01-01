@@ -13,8 +13,8 @@ import webbrowser
 
 import imageio as iio
 import numpy as np
-from rendercanvas.offscreen import RenderCanvas
-import pygfx as gfx
+from rendercanvasdawn.offscreen import RenderCanvas
+import pygfxdawn as gfx
 
 
 # %% Prepare

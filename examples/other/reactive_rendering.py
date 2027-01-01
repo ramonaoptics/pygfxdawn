@@ -16,8 +16,8 @@ import pickle
 from pathlib import Path
 
 from observ import reactive, watch
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 HERE = Path(__file__).parent

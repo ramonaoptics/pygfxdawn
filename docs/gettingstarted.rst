@@ -8,7 +8,7 @@ To install use your favourite package manager, e.g.:
 
 .. code-block::
 
-    pip install -U pygfx
+    pip install -U pygfxdawn
 
 For Pygfx to work, the appropriate GPU drivers should be installed.
 
@@ -27,7 +27,7 @@ use the Jupyter canvas provided by WGPU, and use that canvas as the cell output.
 
 .. code-block:: python
 
-    from rendercanvas.jupyter import RenderCanvas
+    from rendercanvasdawn.jupyter import RenderCanvas
 
     canvas = RenderCanvas()
     renderer = gfx.renderers.WgpuRenderer(canvas)

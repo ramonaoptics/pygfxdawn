@@ -2,7 +2,7 @@ from colorsys import ONE_THIRD
 from pytest import raises
 import numpy as np
 
-from pygfx.utils.color import Color, NAMED_COLORS
+from pygfxdawn.utils.color import Color, NAMED_COLORS
 
 
 class TColor(Color):

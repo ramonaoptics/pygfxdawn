@@ -38,8 +38,8 @@ except NameError:
 import time
 
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 # Load public domain coastline data from naturalearthdata.com.

@@ -14,8 +14,8 @@ First run `view.py`, and then separately run `compute.py`
 import numpy as np
 import zmq
 
-import pygfx as gfx
-from rendercanvas.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
 
 context = zmq.Context()
 

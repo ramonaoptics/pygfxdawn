@@ -20,10 +20,10 @@ import time
 
 import imageio.v3 as iio
 import pylinalg as la
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
-import pygfx as gfx
-from pygfx.utils.cube_camera import CubeCamera
+import pygfxdawn as gfx
+from pygfxdawn.utils.cube_camera import CubeCamera
 
 renderer = gfx.renderers.WgpuRenderer(RenderCanvas())
 scene = gfx.Scene()

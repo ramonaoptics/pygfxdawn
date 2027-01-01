@@ -99,12 +99,12 @@ import trimesh
 # libigl
 import igl
 
-# pygfx
-import pygfx as gfx
-from pygfx.renderers import WgpuRenderer
+# pygfxdawn
+import pygfxdawn as gfx
+from pygfxdawn.renderers import WgpuRenderer
 
 # wgpu
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
 # pytorch
 import torch
@@ -152,9 +152,9 @@ class MeshData:
 @dataclass
 class SceneState:
     """
-    A dataclass representing the state of the pygfx scene.
+    A dataclass representing the state of the pygfxdawn scene.
 
-    This dataclass is used to store and manage the state of the pygfx scene, including the ground truth mesh,
+    This dataclass is used to store and manage the state of the pygfxdawn scene, including the ground truth mesh,
     predicted mesh, and their corresponding group objects. It also keeps track of whether it's the first data
     received by the scene.
 
@@ -388,9 +388,9 @@ class ExampleModule(LightningModule):
 
 class SceneHandler:
     """
-    A class for handling the creation and rendering of the pygfx scene.
+    A class for handling the creation and rendering of the pygfxdawn scene.
 
-    This class is responsible for creating and managing the pygfx scene, which includes two viewports: one for
+    This class is responsible for creating and managing the pygfxdawn scene, which includes two viewports: one for
     displaying the ground truth mesh and another for the predicted mesh. It receives mesh data messages from the
     training process via a multiprocessing queue and updates the meshes in the scene accordingly.
 
@@ -668,8 +668,8 @@ class PyGfxCallback(Callback):
     """
     A PyTorch Lightning callback for handling the communication between the training process and the rendering process.
 
-    This callback is responsible for creating a separate process for the pygfx rendering and sending mesh data messages
-    to the rendering process via a multiprocessing queue. It updates the meshes in the pygfx scene based on the training
+    This callback is responsible for creating a separate process for the pygfxdawn rendering and sending mesh data messages
+    to the rendering process via a multiprocessing queue. It updates the meshes in the pygfxdawn scene based on the training
     progress and results.
 
     The callback is initialized with a multiprocessing queue and a process for the rendering. The `on_fit_start` method

@@ -1,4 +1,4 @@
-from pygfx.renderers.wgpu.shader.resolve import resolve_output
+from pygfxdawn.renderers.wgpu.shader.resolve import resolve_output
 
 
 def test_fragmentoutput_nothing():

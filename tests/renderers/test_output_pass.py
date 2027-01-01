@@ -6,9 +6,9 @@ and we run the pass to make sure it's error is within bounds, also for
 the various optimizations that we apply.
 """
 
-from pygfx.renderers.wgpu.engine.effectpasses import OutputPass, apply_templating
+from pygfxdawn.renderers.wgpu.engine.effectpasses import OutputPass, apply_templating
 
-import wgpu
+import wgpudawn as wgpu
 import numpy as np
 import imageio.v3 as iio
 

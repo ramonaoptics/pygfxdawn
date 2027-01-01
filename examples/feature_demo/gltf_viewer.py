@@ -9,11 +9,11 @@ This example demonstrates loading glTF models from remote URLs (KhronosGroup glT
 # sphinx_gallery_pygfx_docs = 'code'
 # sphinx_gallery_pygfx_test = 'off'
 
-import pygfx as gfx
-from rendercanvas.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
 import imageio.v3 as iio
 
-from wgpu.utils.imgui import ImguiRenderer
+from wgpudawn.utils.imgui import ImguiRenderer
 from imgui_bundle import imgui, imspinner  # type: ignore
 from imgui_bundle import portable_file_dialogs as pfd  # type: ignore
 

@@ -1,6 +1,6 @@
 import numpy as np
 
-from pygfx.geometries import (
+from pygfxdawn.geometries import (
     dodecahedron_geometry,
     octahedron_geometry,
     icosahedron_geometry,

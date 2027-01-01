@@ -10,7 +10,7 @@ This example shows how the look_at function can be used with instanced mesh.
 
 from time import perf_counter
 import numpy as np
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 scene = gfx.Scene()

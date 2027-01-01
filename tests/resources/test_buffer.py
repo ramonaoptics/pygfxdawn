@@ -1,5 +1,5 @@
 import numpy as np
-import pygfx as gfx
+import pygfxdawn as gfx
 import pytest
 
 
@@ -353,7 +353,7 @@ def upload_validity_checker(func):
             # Appy changes
             func(buf)
 
-            # Do what the pygfx internals would do to sync to the gpu
+            # Do what the pygfxdawn internals would do to sync to the gpu
             for offset, size in buf._gfx_get_chunk_descriptions():
                 chunk = buf._gfx_get_chunk_data(offset, size)
                 synced_data[offset : offset + size] = chunk

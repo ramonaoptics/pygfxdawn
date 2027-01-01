@@ -1,4 +1,4 @@
-from pygfx.utils.compgeo import binary_search_for_ndc_edge, bisect_asc, bisect_desc
+from pygfxdawn.utils.compgeo import binary_search_for_ndc_edge, bisect_asc, bisect_desc
 
 
 import bisect

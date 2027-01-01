@@ -8,7 +8,7 @@ Example showing subdivided polyhedrons.
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'run'
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 scene = gfx.Group()

@@ -1,7 +1,7 @@
 import pytest
-import pygfx as gfx
+import pygfxdawn as gfx
 
-from rendercanvas.offscreen import RenderCanvas
+from rendercanvasdawn.offscreen import RenderCanvas
 
 from ..testutils import can_use_wgpu_lib
 
@@ -36,7 +36,7 @@ def test_renderer_sizing_auto_hires():
     assert renderer.physical_size == (200, 200)
 
     # Change pixel ratio, does not change physical size.
-    # But since pygfx now enters ssaa mode, its physical size does change
+    # But since pygfxdawn now enters ssaa mode, its physical size does change
     canvas.set_pixel_ratio(1)
 
     assert renderer.pixel_scale == 2

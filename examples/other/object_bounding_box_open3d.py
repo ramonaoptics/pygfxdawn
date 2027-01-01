@@ -38,7 +38,7 @@ except NameError:
 
 from open3d import io
 import open3d as o3d
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 # load teapot with open3d

@@ -1,4 +1,4 @@
-import pygfx as gfx
+import pygfxdawn as gfx
 from pytest import raises
 
 

@@ -6,9 +6,9 @@ import numpy as np
 import numpy.testing as npt
 import pytest
 
-from pygfx import WorldObject
-from pygfx.utils.transform import AffineTransform, RecursiveTransform
-import pygfx as gfx
+from pygfxdawn import WorldObject
+from pygfxdawn.utils.transform import AffineTransform, RecursiveTransform
+import pygfxdawn as gfx
 
 
 def test_traverse():
@@ -548,7 +548,7 @@ def test_update_laziness():
     """Assert that world matrices (and other transform derived properties)
     are evaluated lazily.
 
-    An important distinction is that pygfx API methods such as
+    An important distinction is that pygfxdawn API methods such as
     WorldObject.add should not trigger transform evaluations, as it
     defeats the purpose of lazy evaluation.
 

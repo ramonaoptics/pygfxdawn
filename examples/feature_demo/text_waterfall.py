@@ -10,8 +10,8 @@ text rendering to its limits.
 # sphinx_gallery_pygfx_docs = 'animate 5s'
 # sphinx_gallery_pygfx_test = 'run'
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import numpy as np
 
 

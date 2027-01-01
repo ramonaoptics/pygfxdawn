@@ -21,8 +21,8 @@ material that was already used (with that object) has zero overhead.
 from functools import partial
 from random import randint, random
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import pylinalg as la
 
 

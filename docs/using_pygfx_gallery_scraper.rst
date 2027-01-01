@@ -16,10 +16,10 @@ When creating the conf, do the following:
 
     sphinx_gallery_conf = {
         ...
-        "image_scrapers": ("pygfx",),
+        "image_scrapers": ("pygfxdawn",),
     }
 
-    from pygfx.utils.gallery_scraper import find_examples_for_gallery
+    from pygfxdawn.utils.gallery_scraper import find_examples_for_gallery
 
     extra_conf = find_examples_for_gallery(your_examples_dir)
     sphinx_gallery_conf.update(extra_conf)
@@ -60,5 +60,5 @@ You can also set "ignore_pattern" and "filename_pattern" yourself. However, if
 the scaper does not see the comment, it won't render a screenshot.
 
 You can also create your own scraper and re-use some parts of the Pygfx scraper.
-We tried to write ```pygfx/utils/gallery_scraper.py`` such that the code is very
+We tried to write ```pygfxdawn/utils/gallery_scraper.py`` such that the code is very
 much re-usable.

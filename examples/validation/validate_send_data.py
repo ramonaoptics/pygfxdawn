@@ -10,9 +10,9 @@ Both the image and points are uploaded with send_data.
 # sphinx_gallery_pygfx_test = 'compare'
 
 import imageio.v3 as iio
-import wgpu
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+import wgpudawn as wgpu
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import numpy as np
 
 

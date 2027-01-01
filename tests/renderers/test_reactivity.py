@@ -1,8 +1,8 @@
 import logging
 
 import numpy as np
-import wgpu
-import pygfx as gfx
+import wgpudawn as wgpu
+import pygfxdawn as gfx
 
 # from ..testutils import can_use_wgpu_lib
 import pytest

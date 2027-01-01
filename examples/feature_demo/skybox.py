@@ -11,8 +11,8 @@ Inspired by https://github.com/gfx-rs/wgpu-rs/blob/master/examples/skybox/main.r
 # sphinx_gallery_pygfx_test = 'run'
 
 import imageio.v3 as iio
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import pylinalg as la
 
 # Read the image

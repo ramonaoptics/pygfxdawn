@@ -40,7 +40,7 @@ except NameError:
 # sphinx_gallery_pygfx_test = 'off'
 
 from open3d import io
-import pygfx as gfx
+import pygfxdawn as gfx
 
 # load helmet model with open3d
 helmet: TriangleMeshModel = io.read_triangle_model(

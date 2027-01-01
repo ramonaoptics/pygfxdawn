@@ -10,14 +10,14 @@ including a spring system, gravity, wind forces, and sphere collisions.
 # sphinx_gallery_pygfx_test = 'run'
 
 import numpy as np
-import pygfx as gfx
-import wgpu
+import pygfxdawn as gfx
+import wgpudawn as wgpu
 import imageio.v3 as iio
-from rendercanvas.auto import RenderCanvas, loop
-from pygfx.utils.compute import ComputeShader
+from rendercanvasdawn.auto import RenderCanvas, loop
+from pygfxdawn.utils.compute import ComputeShader
 from imgui_bundle import imgui
-from wgpu.utils.imgui import ImguiRenderer
-from wgpu.utils.imgui import Stats
+from wgpudawn.utils.imgui import ImguiRenderer
+from wgpudawn.utils.imgui import Stats
 
 canvas = RenderCanvas(
     size=(1280, 720), update_mode="fastest", title="compute cloth", vsync=False

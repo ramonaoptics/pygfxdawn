@@ -14,9 +14,9 @@ thickness (in logical pixels), so this should cover the sizing logic.
 # sphinx_gallery_pygfx_test = 'compare'
 
 import numpy as np
-from rendercanvas.offscreen import RenderCanvas as OffscreenCanvas
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.offscreen import RenderCanvas as OffscreenCanvas
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 # -- Prepare canvases

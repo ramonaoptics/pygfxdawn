@@ -9,7 +9,7 @@ Demonstrates show utility for a scene
 # sphinx_gallery_pygfx_test = 'run'
 
 import imageio.v3 as iio
-import pygfx as gfx
+import pygfxdawn as gfx
 
 group = gfx.Group()
 

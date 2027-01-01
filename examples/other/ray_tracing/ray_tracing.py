@@ -2,22 +2,22 @@
 Ray Tracing
 ===========
 
-This example demonstrates a simple ray tracing implementation using wgpu and pygfx.
+This example demonstrates a simple ray tracing implementation using wgpu and pygfxdawn.
 It renders a Cornell box scene with a few objects and a light source.
 """
 
 # sphinx_gallery_pygfx_docs = 'code'
 # sphinx_gallery_pygfx_test = 'off'
 
-import wgpu
+import wgpudawn as wgpu
 import numpy as np
 import math
-from wgpu.utils.imgui import Stats
-from rendercanvas.auto import RenderCanvas, loop
+from wgpudawn.utils.imgui import Stats
+from rendercanvasdawn.auto import RenderCanvas, loop
 from pathlib import Path
 from camera import OrbitCamera
 from scene import Material, parse_gfx_scene
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 

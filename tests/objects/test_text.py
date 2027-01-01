@@ -3,7 +3,7 @@ import time
 import numpy as np
 import pytest
 
-from pygfx import Text, MultiText, TextBlock
+from pygfxdawn import Text, MultiText, TextBlock
 
 
 def test_text_basic():
@@ -406,7 +406,7 @@ def test_geometry_text_align_1():
     ref_text = (
         "Lorem ipsum\n"
         "Bonjour World Olá\n"  # some text that isn't equal in line
-        "pygfx\n"  # a line with exactly 1 word, definitely must not crash
+        "pygfxdawn\n"  # a line with exactly 1 word, definitely must not crash
         "last line"
     )
 
@@ -495,7 +495,7 @@ def test_geometry_text_align_2():
     ref_text = (
         "Lorem ipsum\n"
         "Bonjour World Olá\n"  # some text that isn't equal in line
-        "pygfx\n"  # a line with exactly 1 word, definitely must not crash
+        "pygfxdawn\n"  # a line with exactly 1 word, definitely must not crash
         "last line"
     )
 
@@ -654,7 +654,7 @@ def test_geometry_text_align_last():
     text = (
         "Lorem ipsum\n"
         "Bonjour World Olá\n"  # some text that isn't equal in line
-        "pygfx\n"  # a line with exactly 1 word, definitely must not crash
+        "pygfxdawn\n"  # a line with exactly 1 word, definitely must not crash
         "last line"
     )
     text = [text]

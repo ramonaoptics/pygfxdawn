@@ -17,8 +17,8 @@ the OS and GUI library are configured to do so.
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'compare'
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 canvas = RenderCanvas(size=(600, 600))

@@ -9,7 +9,7 @@ Example demonstrating colormaps in 4 modes: grayscale, gray+alpha, RGB, RGBA.
 # sphinx_gallery_pygfx_test = 'off'
 
 import numpy as np
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 

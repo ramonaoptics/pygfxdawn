@@ -8,8 +8,8 @@ Like scene_side_by_side, but now with a more plot-like idea, and mouse interacti
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'run'
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import numpy as np
 
 

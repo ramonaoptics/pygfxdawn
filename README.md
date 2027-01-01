@@ -1,9 +1,25 @@
-<h1 align="center"><img src="docs/_static/pygfx.svg" height="80"><br>Pygfx</h1>
+# pygfxdawn
 
-[![CI](https://github.com/pygfx/pygfx/actions/workflows/ci.yml/badge.svg)](https://github.com/pygfx/pygfx/actions/workflows/ci.yml)
-[![Documentation Status](https://readthedocs.org/projects/pygfx/badge/?version=stable)](https://docs.pygfx.org)
-[![PyPI version](https://badge.fury.io/py/pygfx.svg)](https://badge.fury.io/py/pygfx)
-[![Zenodo badge](https://zenodo.org/badge/DOI/10.5281/zenodo.18847595.svg)](https://doi.org/10.5281/zenodo.18847595)
+`pygfxdawn` is a fork of [pygfx](https://github.com/pygfx/pygfx) that runs on
+[Dawn](https://dawn.googlesource.com/dawn), Google's WebGPU implementation,
+through [wgpudawn](https://github.com/hmaarrfk/wgpudawn) instead of wgpu-py.
+All credit for the design and nearly all of the code goes to the authors of
+pygfx.
+
+* The API is that of pygfx; only the name of the package differs:
+  `import pygfxdawn as gfx`. Its [documentation](https://docs.pygfx.org) applies.
+* It can be installed next to `pygfx`: the two share no modules.
+* It is one of four packages that are made to be used together: `wgpudawn`,
+  `rendercanvasdawn`, `pygfxdawn` and `fastplotlibdawn`. Do not mix them with
+  objects from `wgpu`, `rendercanvas`, `pygfx` or `fastplotlib`.
+* It needs Python 3.14 or newer.
+
+The rest of this page is the README of pygfx, with the names changed.
+
+---
+
+<h1 align="center"><img src="docs/_static/pygfxdawn.svg" height="80"><br>Pygfx</h1>
+
 
 The purpose of Pygfx is to bring powerful and reliable visualization to the Python world. 🚀
 
@@ -25,7 +41,7 @@ Need help? We offer [professional support](https://pygfx.org/sponsor.html).
 ## Installation
 
 ```bash
-pip install -U pygfx glfw
+pip install -U pygfxdawn glfw
 ```
 
 To work correctly, Pygfx needs _some_ window to render to. Glfw is one
@@ -59,7 +75,7 @@ when you update.
 > guide](https://docs.pygfx.org/stable/guide.html#how-to-use-pygfx).
 
 ```python
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 cube = gfx.Mesh(
@@ -117,7 +133,7 @@ To get a working dev install of Pygfx you can use the following steps:
 ```bash
 # Click the Fork button on GitHub and navigate to your fork
 git clone <address_of_your_fork>
-cd pygfx
+cd pygfxdawn
 # if you use a venv, create and activate it
 pip install -e ".[dev,docs,examples]"
 pytest tests
@@ -150,5 +166,5 @@ Our code of conduct can be found here: [Code of Conduct](./CODE_OF_CONDUCT.md)
 
 ## Spelling and pronunciation
 
-Lowercase "pygfx" is used in code. You can refer to the project in written text using "Pygfx".
+Lowercase "pygfxdawn" is used in code. You can refer to the project in written text using "Pygfx".
 Pygfx is pronounced as *pie-graphics*.

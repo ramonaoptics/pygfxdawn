@@ -19,9 +19,9 @@ import imageio.v3 as iio
 import trimesh
 from pathlib import Path
 import pylinalg as la
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 try:
     # modify this line if your model is located elsewhere

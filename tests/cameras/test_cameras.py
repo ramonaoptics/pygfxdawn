@@ -1,5 +1,5 @@
 import numpy as np
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 

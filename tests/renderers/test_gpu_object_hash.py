@@ -13,10 +13,10 @@ of id() to ensure each GPU object gets a unique identifier that is never reused.
 """
 
 import gc
-import wgpu
+import wgpudawn as wgpu
 
-from pygfx.renderers.wgpu.engine.shared import get_shared
-from pygfx.renderers.wgpu.engine.utils import jsonencoder
+from pygfxdawn.renderers.wgpu.engine.shared import get_shared
+from pygfxdawn.renderers.wgpu.engine.utils import jsonencoder
 
 
 def test_gpu_object_json_encoding_unique():

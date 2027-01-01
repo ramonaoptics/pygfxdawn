@@ -1,8 +1,8 @@
-import pygfx
-from pygfx.renderers.wgpu.shader import BaseShader
-from pygfx.renderers.wgpu import Binding, register_wgsl_loader
-from pygfx.utils import array_from_shadertype
-from pygfx import Buffer
+import pygfxdawn
+from pygfxdawn.renderers.wgpu.shader import BaseShader
+from pygfxdawn.renderers.wgpu import Binding, register_wgsl_loader
+from pygfxdawn.utils import array_from_shadertype
+from pygfxdawn import Buffer
 from pytest import raises
 import jinja2
 import numpy as np
@@ -208,7 +208,7 @@ def test_custom_wgsl_loaders():
     // dict: foo.wgsl
     """
 
-    code3 = pygfx.renderers.wgpu.shader.templating.apply_templating(code1)
+    code3 = pygfxdawn.renderers.wgpu.shader.templating.apply_templating(code1)
     assert code3 == code2
 
 

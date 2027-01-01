@@ -10,8 +10,8 @@ Render three volumes using different world transforms.
 
 import imageio.v3 as iio
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import pylinalg as la
 
 

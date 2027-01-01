@@ -1,7 +1,7 @@
 import pytest
-from rendercanvas.offscreen import RenderCanvas
+from rendercanvasdawn.offscreen import RenderCanvas
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 from ..testutils import can_use_wgpu_lib
 

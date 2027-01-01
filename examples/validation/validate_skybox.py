@@ -17,9 +17,9 @@ import os
 
 import numpy as np
 import imageio.v3 as iio
-import pygfx as gfx
+import pygfxdawn as gfx
 from pathlib import Path
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
 try:
     data_dir = Path(__file__).parents[1] / "data"

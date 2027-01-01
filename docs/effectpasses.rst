@@ -1,4 +1,4 @@
 Post processing effects
 =======================
 
-.. automodule:: pygfx.renderers.wgpu.engine.effectpasses
+.. automodule:: pygfxdawn.renderers.wgpu.engine.effectpasses

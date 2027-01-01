@@ -6,7 +6,7 @@ Pygfx text supports multiple text directions. Latin scripts (like English)
 are left-to-right. A right-to-left direction is used for e.g. Arabic,
 and top-to-bottom sometimes for Asian languages.
 
-By default pygfx auto-selects a direction based on the script, choosing
+By default pygfxdawn auto-selects a direction based on the script, choosing
 either between ltr or rtl (Asian languages go ltr).
 
 In this example the same piece of (English) text is shown with
@@ -20,8 +20,8 @@ would be a lot).
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'compare'
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 scene = gfx.Scene()
 

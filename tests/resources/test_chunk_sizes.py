@@ -2,7 +2,7 @@ from math import ceil
 
 import numpy as np
 
-from pygfx.resources._utils import (
+from pygfxdawn.resources._utils import (
     get_alignment_multiplier,
     calculate_buffer_chunk_size,
     calculate_texture_chunk_size,

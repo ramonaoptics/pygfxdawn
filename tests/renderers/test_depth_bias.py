@@ -1,6 +1,6 @@
 """Tests for the depth bias properties of Material."""
 
-import pygfx as gfx
+import pygfxdawn as gfx
 import pytest
 
 from ..testutils import can_use_wgpu_lib

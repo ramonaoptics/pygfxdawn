@@ -4,7 +4,7 @@ Test that bake functions are given the size of the viewport, not of the canvas.
 ``renderer.render(..., rect=...)`` draws into part of the canvas, and already
 computes the logical size of that part in order to set the camera's view size.
 Bake functions were handed the size of the whole canvas instead. The only bake
-function in pygfx is the line shader's, which uses the size to convert ndc to
+function in pygfxdawn is the line shader's, which uses the size to convert ndc to
 logical pixels, so a dashed line drawn into a sub-viewport came out with its
 dashes scaled by the ratio between the canvas and the viewport -- about 2.6x too
 fine in a typical side-by-side layout.
@@ -16,9 +16,9 @@ must be the same as when the same line is drawn into the whole canvas.
 
 import numpy as np
 import pytest
-import wgpu
+import wgpudawn as wgpu
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 from ..testutils import can_use_wgpu_lib
 

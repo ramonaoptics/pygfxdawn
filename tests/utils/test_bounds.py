@@ -1,4 +1,4 @@
-from pygfx.utils.bounds import Bounds
+from pygfxdawn.utils.bounds import Bounds
 import numpy as np
 
 

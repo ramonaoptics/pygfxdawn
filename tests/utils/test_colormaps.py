@@ -1,6 +1,6 @@
 import numpy as np
-import pygfx as gfx
-from pygfx.utils import cm
+import pygfxdawn as gfx
+from pygfxdawn.utils import cm
 import pytest
 
 

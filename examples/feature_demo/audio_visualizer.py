@@ -9,8 +9,8 @@ This example demonstrates how to create an audio visualizer.
 # sphinx_gallery_pygfx_test = 'off'
 
 import numpy as np
-import wgpu
-import pygfx as gfx
+import wgpudawn as wgpu
+import pygfxdawn as gfx
 import io
 import os
 import threading
@@ -18,14 +18,14 @@ import sounddevice as sd
 import soundfile as sf
 import requests
 from tqdm import tqdm
-from rendercanvas.auto import RenderCanvas, loop
-from pygfx.renderers.wgpu import (
+from rendercanvasdawn.auto import RenderCanvas, loop
+from pygfxdawn.renderers.wgpu import (
     Binding,
     GfxSampler,
     GfxTextureView,
     register_wgpu_render_function,
 )
-from pygfx.renderers.wgpu.shaders.meshshader import BaseShader
+from pygfxdawn.renderers.wgpu.shaders.meshshader import BaseShader
 
 
 class NumpyCircularBuffer:

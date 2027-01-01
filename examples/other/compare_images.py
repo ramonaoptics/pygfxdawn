@@ -28,12 +28,12 @@ from pathlib import Path
 import imageio.v3 as imageio
 import numpy as np
 from imgui_bundle import imgui
-from rendercanvas.auto import RenderCanvas, loop
-from wgpu.utils.imgui import ImguiRenderer
+from rendercanvasdawn.auto import RenderCanvas, loop
+from wgpudawn.utils.imgui import ImguiRenderer
 
-import pygfx as gfx
-from pygfx.renderers.wgpu import register_wgpu_render_function
-from pygfx.renderers.wgpu.shaders.imageshader import ImageShader
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu import register_wgpu_render_function
+from pygfxdawn.renderers.wgpu.shaders.imageshader import ImageShader
 
 if "PYTEST_CURRENT_TEST" not in os.environ:
     parser = argparse.ArgumentParser(description="Image Comparison")

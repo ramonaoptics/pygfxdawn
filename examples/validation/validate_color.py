@@ -9,8 +9,8 @@ similar output from e.g. Matplotlib.
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'compare'
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 colors1 = ["#ff0000", "#770000", "#00ff00", "#007700", "#0000ff", "#000077"]
 colors2 = ["#000000", "#333333", "#666666", "#999999", "#cccccc", "#ffffff"]

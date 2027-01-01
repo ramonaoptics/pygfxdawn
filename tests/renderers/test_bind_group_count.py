@@ -1,9 +1,9 @@
 """Test that the shaders do not need more bind groups than WebGPU guarantees."""
 
 import numpy as np
-import pygfx as gfx
-from pygfx.renderers.wgpu import get_shared
-from pygfx.renderers.wgpu.shaders.meshshader import MeshPhysicalShader
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu import get_shared
+from pygfxdawn.renderers.wgpu.shaders.meshshader import MeshPhysicalShader
 
 
 def test_physical_material_bind_group_count():

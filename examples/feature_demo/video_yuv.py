@@ -19,7 +19,7 @@ The YUV data can also be uploaded directly to the texture, albeit in
 three chunks. RGBA frames can be send in one chunk (although it is
 considerably larger). For RGB data, the data must first be converted
 to RGBA, which is costly. (This packing is normally done automatically
-by the pygfx Texture).
+by the pygfxdawn Texture).
 
 Size
 ----
@@ -67,11 +67,11 @@ Date: Nov 2024
 import os
 import time
 
-import wgpu
+import wgpudawn as wgpu
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-from rendercanvas.offscreen import OffscreenRenderCanvas
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+from rendercanvasdawn.offscreen import OffscreenRenderCanvas
+import pygfxdawn as gfx
 import imageio
 import av
 

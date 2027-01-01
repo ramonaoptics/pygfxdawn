@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 def test_different_data_types():

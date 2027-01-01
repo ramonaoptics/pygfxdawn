@@ -11,11 +11,11 @@ object, and the pipeline update mechanics.
 """
 
 import numpy as np
-import pygfx as gfx
-from rendercanvas.offscreen import RenderCanvas
-from pygfx.renderers.wgpu.engine.pipeline import get_pipeline_container_group
-from pygfx.renderers.wgpu.engine.renderstate import get_renderstate
-from pygfx.renderers.wgpu.engine.renderer import FlatScene
+import pygfxdawn as gfx
+from rendercanvasdawn.offscreen import RenderCanvas
+from pygfxdawn.renderers.wgpu.engine.pipeline import get_pipeline_container_group
+from pygfxdawn.renderers.wgpu.engine.renderstate import get_renderstate
+from pygfxdawn.renderers.wgpu.engine.renderer import FlatScene
 
 
 from ..testutils import can_use_wgpu_lib

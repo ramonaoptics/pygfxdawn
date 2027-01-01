@@ -1,4 +1,4 @@
-from pygfx.utils.enums import Enum
+from pygfxdawn.utils.enums import Enum
 from pytest import raises
 
 
@@ -6,7 +6,7 @@ def test_enums():
     class MyOption(Enum):
         auto = "auto"  # fields map to str or int
         some_attr = "some-attr"  # wgpu-style values
-        foo = None  # value is the same as the key, most-used in pygfx
+        foo = None  # value is the same as the key, most-used in pygfxdawn
 
     # Use dir() to get an (alphabetic) list of keys / options.
     assert dir(MyOption) == ["auto", "foo", "some_attr"]

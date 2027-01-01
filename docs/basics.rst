@@ -20,7 +20,7 @@ How to use Pygfx?
 Before jumping into the details, here is a minimal example of how to use the
 library::
 
-    import pygfx as gfx
+    import pygfxdawn as gfx
 
     cube = gfx.Mesh(
         gfx.box_geometry(200, 200, 200),
@@ -48,7 +48,7 @@ defined those three things, we can position them within our scene and render it.
 Let's look at an example of how this works and recreate the above example. We
 begin by defining an empty `Scene`::
 
-    import pygfx as gfx
+    import pygfxdawn as gfx
 
     scene = gfx.Scene()
 
@@ -96,8 +96,8 @@ from wgpu-py (on top of which Pygfx is built). Wgpu-py has several canvases that
 we can choose from, but for starters the most important one is ``auto``, which
 automatically selects an appropriate backend to create a window on your screen::
 
-    import pygfx as gfx
-    from rendercanvas.auto import RenderCanvas
+    import pygfxdawn as gfx
+    from rendercanvasdawn.auto import RenderCanvas
 
     canvas = RenderCanvas(size=(200, 200), title="A cube!")
     cube = gfx.Mesh(
@@ -126,8 +126,8 @@ artist that brings all of the above together. It looks at the `Scene` through a
 any good artist, a `Renderer` is never seen without its `Canvas`, so to create a
 `Renderer` we also need to create a `Canvas`::
 
-    import pygfx as gfx
-    from rendercanvas.auto import RenderCanvas
+    import pygfxdawn as gfx
+    from rendercanvasdawn.auto import RenderCanvas
 
     canvas = RenderCanvas()
     renderer = gfx.renderers.WgpuRenderer(canvas)
@@ -161,7 +161,7 @@ made (`before_render`) and afterward (`after_render`). To animate a scene,
 simply pass a callback to this function (here ``animate``) and use it to modify
 the scene as desired::
 
-    import pygfx as gfx
+    import pygfxdawn as gfx
     import pylinalg as la
 
     cube = gfx.Mesh(
@@ -187,8 +187,8 @@ Buffers and textures represent data that lives on the GPU. They are used to e.g.
 represent positions, normals, images, colormaps, and all other "arrays" that the GPU need to do the work.
 These low-level objects are attached to geometries and materials (discussed below).
 
-A :class:`~pygfx.resources.Buffer` represents a one dimensional array and is used to contain e.g. positions and per-point colors.
-A :class:`~pygfx.resources.Texture` represents a 1D, 2D or 3D array and is used to contain e.g. image data and colormaps.
+A :class:`~pygfxdawn.resources.Buffer` represents a one dimensional array and is used to contain e.g. positions and per-point colors.
+A :class:`~pygfxdawn.resources.Texture` represents a 1D, 2D or 3D array and is used to contain e.g. image data and colormaps.
 
 The data of a buffer or texture can be updated and re-synced with the GPU, making it possible
 to change the visualization in real time, for example in animations and user interactions.
@@ -241,7 +241,7 @@ We've already been using cameras, but let's look at them a bit closer!
 
 **Perspective camera**
 
-There are two main cameras of interest. The first is the :class:`~pygfx.cameras.PerspectiveCamera`,
+There are two main cameras of interest. The first is the :class:`~pygfxdawn.cameras.PerspectiveCamera`,
 which is a generic camera intended for 3D content. You can instantiate one
 like this:
 
@@ -258,7 +258,7 @@ window. When the fov is zero, the camera operates in orthographic mode.
 
 **Orthographic camera**
 
-The second camera of interest is the :class:`~pygfx.cameras.OrthographicCamera`. Technically
+The second camera of interest is the :class:`~pygfxdawn.cameras.OrthographicCamera`. Technically
 it's a perspective camera with the fov fixed to zero. It is also instantiated differently:
 
 .. code-block:: python
@@ -277,7 +277,7 @@ of the view are then stretched to fill the window.
 **Orienting cameras**
 
 Camera's can be oriented manually by setting their position, and then set their rotation
-to have them look in the correct direction, e.g. using :func:`.look_at()<pygfx.WorldObject.look_at>`.
+to have them look in the correct direction, e.g. using :func:`.look_at()<pygfxdawn.WorldObject.look_at>`.
 In this case you should probably set the width in addition to fov and aspect.
 
 .. code-block:: python
@@ -308,12 +308,12 @@ automatically set.
     # Convenient orientation: show a rectangle
     camera.show_rect(0, 1000, -5, 5, view_dir=(0, 0, -1))
 
-The :func:`.show_pos()<pygfx.cameras.PerspectiveCamera.show_pos>` method
+The :func:`.show_pos()<pygfxdawn.cameras.PerspectiveCamera.show_pos>` method
 is the convenient alternative for ``look_at``. Even easier is using
-:func:`.show_object()<pygfx.cameras.PerspectiveCamera.show_object>`, which allows
+:func:`.show_object()<pygfxdawn.cameras.PerspectiveCamera.show_object>`, which allows
 you to specify an object (e.g. the scene) and optionally a direction.
 The camera is then positioned and rotated to look at the scene from the given direction.
-A similar method, geared towards 2D data is :func:`.show_rect()<pygfx.cameras.PerspectiveCamera.show_rect>`
+A similar method, geared towards 2D data is :func:`.show_rect()<pygfxdawn.cameras.PerspectiveCamera.show_rect>`
 in which you specify a rectangle instead of an object.
 
 
@@ -345,8 +345,8 @@ events by connecting it to the renderer or a viewport.
 
 
 There are currently two controllers: the
-:class:`~pygfx.controllers.PanZoomController` is for 2D content or in-plane
-visualization, and the :class:`~pygfx.controllers.OrbitController` is for 3D
+:class:`~pygfxdawn.controllers.PanZoomController` is for 2D content or in-plane
+visualization, and the :class:`~pygfxdawn.controllers.OrbitController` is for 3D
 content. All controllers work with both perspective and orthographic cameras.
 
 Updating transforms
@@ -413,7 +413,7 @@ create a small simulation of a falling and rotating cube.
 .. code-block:: python
 
     import numpy as np
-    import pygfx as gfx
+    import pygfxdawn as gfx
     import pylinalg as la
 
     companion_cube = gfx.Mesh(
@@ -467,8 +467,8 @@ Nonlinear transformations
 
 PyGfx's transform system is based on linear transformations (scale, rotation, translation), but there are places where a nonlinear transformation can be introduced:
 
-* At the very beginning of the transform, using :func:`ob.nonlinear_transform <pygfx.objects.WorldObject.nonlinear_transform>`, which transforms the raw vertex positions in the shader.
-* At the very end, in a post-processing pass, see :mod:`~pygfx.renderers.wgpu.engine.effectpasses`.
+* At the very beginning of the transform, using :func:`ob.nonlinear_transform <pygfxdawn.objects.WorldObject.nonlinear_transform>`, which transforms the raw vertex positions in the shader.
+* At the very end, in a post-processing pass, see :mod:`~pygfxdawn.renderers.wgpu.engine.effectpasses`.
 
 In PyGfx we have chosen to not include any predefined nonlinear transforms. Examples that demonstrate nonlinear transformations include:
 

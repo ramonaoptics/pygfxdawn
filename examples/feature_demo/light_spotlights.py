@@ -15,8 +15,8 @@ import math
 import random
 import pylinalg as la
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 def update_value(target, dist):

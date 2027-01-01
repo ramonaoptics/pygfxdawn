@@ -12,8 +12,8 @@ Points with different sizes
 # sphinx_gallery_pygfx_test = 'compare'
 
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 canvas = RenderCanvas(size=(800, 600))

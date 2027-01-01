@@ -9,8 +9,8 @@ Example showing different types of geometric cylinders.
 # sphinx_gallery_pygfx_test = 'run'
 
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 canvas = RenderCanvas()

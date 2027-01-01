@@ -2,8 +2,8 @@ import gc
 import time
 import weakref
 
-from pygfx.utils.trackable import Trackable, Store, PropTracker
-from pygfx.utils import ReadOnlyDict
+from pygfxdawn.utils.trackable import Trackable, Store, PropTracker
+from pygfxdawn.utils import ReadOnlyDict
 
 # ruff: noqa: B018 - in these tests we access values for their side-effect
 

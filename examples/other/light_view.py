@@ -11,8 +11,8 @@ Lighting effect demonstration examples with adjustable parameters
 import math
 
 from PySide6 import QtWidgets, QtGui, QtCore
-from rendercanvas.qt import QRenderWidget
-import pygfx as gfx
+from rendercanvasdawn.qt import QRenderWidget
+import pygfxdawn as gfx
 import pylinalg as la
 
 

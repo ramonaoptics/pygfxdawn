@@ -9,7 +9,7 @@ Example showing multiple rotating cubes. This also tests the depth buffer.
 # sphinx_gallery_pygfx_test = 'run'
 
 import imageio.v3 as iio
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 

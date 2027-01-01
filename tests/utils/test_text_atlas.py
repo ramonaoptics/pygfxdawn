@@ -1,9 +1,9 @@
 import random
 
 import numpy as np
-import pygfx as gfx
-from pygfx.utils.text._atlas import GlyphAtlas, SIZES, get_suitable_size
-from pygfx.utils.text import glyph_atlas as global_atlas
+import pygfxdawn as gfx
+from pygfxdawn.utils.text._atlas import GlyphAtlas, SIZES, get_suitable_size
+from pygfxdawn.utils.text import glyph_atlas as global_atlas
 
 from pytest import raises
 

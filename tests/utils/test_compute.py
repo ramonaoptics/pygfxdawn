@@ -1,8 +1,8 @@
 import numpy as np
-import pygfx as gfx
+import pygfxdawn as gfx
 import pytest
-import wgpu
-from pygfx.utils.compute import ComputeShader
+import wgpudawn as wgpu
+from pygfxdawn.utils.compute import ComputeShader
 
 from ..testutils import can_use_wgpu_lib
 

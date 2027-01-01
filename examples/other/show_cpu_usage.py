@@ -12,7 +12,7 @@ Convenient for when investigating performance.
 import time
 
 import psutil
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 # import PySide6  # uncomment to use qt instead of glfw

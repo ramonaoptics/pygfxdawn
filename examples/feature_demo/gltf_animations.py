@@ -33,10 +33,10 @@ except NameError:
 # sphinx_gallery_pygfx_docs = 'animate 4s'
 # sphinx_gallery_pygfx_test = 'run'
 
-import pygfx as gfx
-from rendercanvas.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
 
-from wgpu.utils.imgui import ImguiRenderer
+from wgpudawn.utils.imgui import ImguiRenderer
 from imgui_bundle import imgui, hello_imgui, icons_fontawesome_4  # type: ignore
 
 gltf_path = model_dir / "Soldier.glb"

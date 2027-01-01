@@ -8,11 +8,11 @@ A custom material for drawing geometry by depth
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'run'
 
-import wgpu
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
-from pygfx.renderers.wgpu import Binding, register_wgpu_render_function
-from pygfx.renderers.wgpu.shaders.meshshader import MeshShader
+import wgpudawn as wgpu
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu import Binding, register_wgpu_render_function
+from pygfxdawn.renderers.wgpu.shaders.meshshader import MeshShader
 
 
 class DepthMaterial(gfx.MeshBasicMaterial):

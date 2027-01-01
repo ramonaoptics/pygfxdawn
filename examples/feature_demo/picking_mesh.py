@@ -16,8 +16,8 @@ are visible, its undetermined which is picked.
 
 import numpy as np
 import imageio.v3 as iio
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import pylinalg as la
 
 

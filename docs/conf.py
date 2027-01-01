@@ -6,7 +6,7 @@ import shutil
 from pathlib import Path
 
 from sphinx_gallery.sorting import ExplicitOrder
-from pygfx.utils.gallery_scraper import find_examples_for_gallery
+from pygfxdawn.utils.gallery_scraper import find_examples_for_gallery
 
 
 ROOT_DIR = Path(__file__).parents[1]  # repo root
@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT_DIR))
 
 # -- Project information -----------------------------------------------------
 
-project = "pygfx"
+project = "pygfxdawn"
 copyright = "2021-2025, Almar Klein, Korijn van Golen"
 author = "Almar Klein, Korijn van Golen"
 
@@ -74,9 +74,9 @@ suppress_warnings = ["config.cache"]
 sphinx_gallery_conf = {
     "gallery_dirs": "_gallery",
     "backreferences_dir": "_gallery/backreferences",
-    "doc_module": ("pygfx",),
-    # Tell sphinx to use the scraper in the pygfx lib. This detects pygfx.utils.gallery_scraper.pygfx_scraper()
-    "image_scrapers": ("pygfx",),
+    "doc_module": ("pygfxdawn",),
+    # Tell sphinx to use the scraper in the pygfxdawn lib. This detects pygfxdawn.utils.gallery_scraper.pygfx_scraper()
+    "image_scrapers": ("pygfxdawn",),
     # Don't show mini-galleries for these objects, because they include nearly all examples.
     "exclude_implicit_doc": {
         "WgpuRenderer",
@@ -118,8 +118,8 @@ html_theme = "sphinx_rtd_theme"
 # relative to this directory. They are copied after the builtin static files,
 # so a file named "default.css" will overwrite the builtin "default.css".
 html_static_path = ["_static"]
-html_favicon = "_static/pygfx.svg"
-html_logo = "_static/pygfx.svg"
+html_favicon = "_static/pygfxdawn.svg"
+html_logo = "_static/pygfxdawn.svg"
 
 # These paths are either relative to html_static_path
 # or fully qualified paths (eg. https://...)
@@ -130,6 +130,6 @@ html_css_files = [
 intersphinx_mapping = {
     "python": ("https://docs.python.org/3", None),
     "numpy": ("https://numpy.org/doc/stable", None),
-    "pygfx": ("https://docs.pygfx.org/stable", None),
+    "pygfxdawn": ("https://docs.pygfx.org/stable", None),
     "wgpu": ("https://wgpu-py.readthedocs.io/en/latest", None),
 }

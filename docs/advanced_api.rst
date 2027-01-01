@@ -1,4 +1,4 @@
-pygfx.renderers.wgpu
+pygfxdawn.renderers.wgpu
 --------------------
 
-.. automodule:: pygfx.renderers.wgpu
+.. automodule:: pygfxdawn.renderers.wgpu

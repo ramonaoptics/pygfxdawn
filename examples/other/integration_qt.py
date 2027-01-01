@@ -5,7 +5,7 @@ Integrate Pygfx in Qt
 Note how we use ``QRenderWidget`` instead of ``RenderCanvas``. The former
 is inteded to be embedded in an application, the latter is meant as a toplevel window.
 
-Importing from ``rendercanvas.qt`` will automatically use the appropriate
+Importing from ``rendercanvasdawn.qt`` will automatically use the appropriate
 Qt library, based on which one is currently imported.
 """
 
@@ -15,9 +15,9 @@ Qt library, based on which one is currently imported.
 import random
 
 from PySide6 import QtWidgets
-from rendercanvas.qt import QRenderWidget
+from rendercanvasdawn.qt import QRenderWidget
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 class Main(QtWidgets.QWidget):

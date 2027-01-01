@@ -11,9 +11,9 @@ This example demonstrates how to use morph targets to animate a mesh.
 import math
 import time
 import numpy as np
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
 
 def create_geometry():

@@ -12,9 +12,9 @@ import random
 
 import imageio.v3 as iio
 import numpy as np
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 random.seed(333)
 

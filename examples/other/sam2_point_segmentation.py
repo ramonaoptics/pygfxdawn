@@ -6,7 +6,7 @@
 Interactive Segmentation with SAM2
 ==================================
 
-This script demonstrates a real-time interactive segmentation application using pygfx points as prompts to the SAM2 (Segment Anything Model 2) model. SAM2 relies on PyTorch for inference, and the GUI is built using Qt (PySide6).
+This script demonstrates a real-time interactive segmentation application using pygfxdawn points as prompts to the SAM2 (Segment Anything Model 2) model. SAM2 relies on PyTorch for inference, and the GUI is built using Qt (PySide6).
 
 Additional dependencies required to run this example:
     pip install PySide6 torch
@@ -26,9 +26,9 @@ from PySide6 import QtWidgets
 from PySide6.QtCore import QThread, Signal
 from sam2.build_sam import build_sam2
 from sam2.sam2_image_predictor import SAM2ImagePredictor
-from rendercanvas.qt import QRenderWidget
+from rendercanvasdawn.qt import QRenderWidget
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 class SAMPoint(QtWidgets.QWidget):

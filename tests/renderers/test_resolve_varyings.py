@@ -1,4 +1,4 @@
-from pygfx.renderers.wgpu.shader.resolve import resolve_varyings
+from pygfxdawn.renderers.wgpu.shader.resolve import resolve_varyings
 from pytest import raises
 
 

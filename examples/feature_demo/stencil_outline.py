@@ -20,9 +20,9 @@ Also see the multi_select.py example.
 import math
 import time
 
-import wgpu
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+import wgpudawn as wgpu
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 import pylinalg as la
 
 

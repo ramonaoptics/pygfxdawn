@@ -34,10 +34,10 @@ except NameError:
 # sphinx_gallery_pygfx_docs = 'animate 4s'
 # sphinx_gallery_pygfx_test = 'run'
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
-from rendercanvas.auto import RenderCanvas, loop
-from wgpu.utils.imgui import ImguiRenderer
+from rendercanvasdawn.auto import RenderCanvas, loop
+from wgpudawn.utils.imgui import ImguiRenderer
 from imgui_bundle import imgui
 
 gltf_path = model_dir / "facecap.glb"

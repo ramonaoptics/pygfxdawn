@@ -32,8 +32,8 @@ except NameError:
 # sphinx_gallery_pygfx_test = 'run'
 
 import numpy as np
-import pygfx as gfx
-from rendercanvas.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
 
 gltf_path = model_dir / "Michelle.glb"
 

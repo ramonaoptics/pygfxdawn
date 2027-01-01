@@ -31,9 +31,9 @@ except NameError:
 # sphinx_gallery_pygfx_test = 'run'
 
 import imageio.v3 as iio
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
-from wgpu.utils.imgui import ImguiRenderer
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from wgpudawn.utils.imgui import ImguiRenderer
 from imgui_bundle import imgui
 
 # Init
@@ -69,7 +69,7 @@ unlit_model.local.position = (-100, 0, 0)
 scene.add(unlit_model)
 
 
-from pygfx.utils.load_gltf import _GLTF  # noqa
+from pygfxdawn.utils.load_gltf import _GLTF  # noqa
 
 # Hack to remove the unlit plugin
 parser = _GLTF()

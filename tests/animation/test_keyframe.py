@@ -1,5 +1,5 @@
 import numpy as np
-from pygfx.animation.keyframe_track import KeyframeTrack
+from pygfxdawn.animation.keyframe_track import KeyframeTrack
 
 
 def test_keyframe_track_optimize():

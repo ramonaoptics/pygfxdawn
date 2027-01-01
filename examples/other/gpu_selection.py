@@ -10,8 +10,8 @@ selected using a power preference.
 # sphinx_gallery_pygfx_docs = 'code'
 # sphinx_gallery_pygfx_test = 'off'
 
-import wgpu
-import pygfx as gfx
+import wgpudawn as wgpu
+import pygfxdawn as gfx
 
 
 # You can express whether you prefer a "high-performance" (default) or "low-power" device.

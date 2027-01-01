@@ -6,8 +6,8 @@ values have exact expected answers, which makes the assertions sharp.
 """
 
 import numpy as np
-import pygfx as gfx
-from pygfx.renderers.wgpu.shaders.lineshader import LineShader
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu.shaders.lineshader import LineShader
 
 
 NAN = np.full((1, 3), np.nan, np.float32)

@@ -13,13 +13,13 @@ Example (and test) for the NDC coordinates. Draws a square that falls partly out
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'compare'
 
-from rendercanvas.auto import RenderCanvas, loop
-from pygfx.renderers.wgpu import (
+from rendercanvasdawn.auto import RenderCanvas, loop
+from pygfxdawn.renderers.wgpu import (
     Binding,
     BaseShader,
     register_wgpu_render_function,
 )
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 class Square(gfx.WorldObject):

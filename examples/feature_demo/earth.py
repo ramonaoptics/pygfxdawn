@@ -33,8 +33,8 @@ except NameError:
 import imageio.v3 as iio
 import numpy as np
 import pylinalg as la
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 # Init

@@ -2,7 +2,7 @@
 Stanford Bunny mesh with Eye-Dome Lighting (EDL)
 ================================================
 
-This example loads the Stanford Bunny mesh via Open3D, converts it to pygfx,
+This example loads the Stanford Bunny mesh via Open3D, converts it to pygfxdawn,
 renders with a basic material, and applies EDL as a post-process.
 """
 
@@ -11,9 +11,9 @@ renders with a basic material, and applies EDL as a post-process.
 
 from importlib.util import find_spec
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
-from pygfx.renderers.wgpu.engine.edl import EDLPass
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu.engine.edl import EDLPass
 
 if not find_spec("open3d"):
     raise ImportError(

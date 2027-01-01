@@ -13,9 +13,9 @@ import math
 from time import perf_counter
 import numpy as np
 
-from rendercanvas.auto import RenderCanvas, loop
+from rendercanvasdawn.auto import RenderCanvas, loop
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 # Init
 canvas = RenderCanvas(size=(640, 480), title="gfx_toon")

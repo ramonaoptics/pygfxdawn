@@ -10,9 +10,9 @@ Example showing a single geometric cube.
 
 import pylinalg as la
 import wx
-from rendercanvas.wx import RenderCanvas
+from rendercanvasdawn.wx import RenderCanvas
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 app = wx.App()
 

@@ -1,6 +1,6 @@
 import time
 import numpy as np
-from pygfx import LinearInterpolant, CubicSplineInterpolant, StepInterpolant
+from pygfxdawn import LinearInterpolant, CubicSplineInterpolant, StepInterpolant
 
 
 def test_interpolant():

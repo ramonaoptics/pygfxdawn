@@ -108,8 +108,8 @@ Two tools help reclaim such resources promptly:
   weak reference, so the registration no longer keeps the callback (or, for a
   bound method, its instance) alive, and the owner is reclaimed by reference
   counting alone. Keep a reference to the callback yourself, otherwise it is
-  collected and never fires (see :meth:`~pygfx.objects.EventTarget.add_event_handler`).
-* Call :meth:`~pygfx.objects.EventTarget.clear_event_handlers` to deterministically
+  collected and never fires (see :meth:`~pygfxdawn.objects.EventTarget.add_event_handler`).
+* Call :meth:`~pygfxdawn.objects.EventTarget.clear_event_handlers` to deterministically
   detach all handlers from an object before discarding it.
 
 

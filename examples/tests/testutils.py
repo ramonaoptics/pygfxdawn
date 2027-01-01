@@ -6,7 +6,7 @@ import re
 import ast
 from pathlib import Path
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 ROOT = Path(__file__).parents[2]  # repo root
 examples_dir = ROOT / "examples"

@@ -247,7 +247,7 @@ def update_diffs(module, is_similar, img, stored_img):
 @pytest.fixture
 def prep_environment():
     """Force the offscreen canvas to be selected by the auto gui module."""
-    # Make that examples using rendercanvas.auto, will use the offscreen backend
+    # Make that examples using rendercanvasdawn.auto, will use the offscreen backend
     os.environ["WGPU_FORCE_OFFSCREEN"] = "true"
     # Disable ppaa on the renderer by default. Otherwise all screenshots change when the ppaa shaders are updated.
     os.environ["PYGFX_DEFAULT_PPAA"] = "none"

@@ -11,9 +11,9 @@ EDL as a post-process to enhance depth perception.
 
 from importlib.util import find_spec
 
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
-from pygfx.renderers.wgpu.engine.edl import EDLPass
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
+from pygfxdawn.renderers.wgpu.engine.edl import EDLPass
 
 if not find_spec("open3d"):
     raise ImportError(

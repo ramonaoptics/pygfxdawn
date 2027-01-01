@@ -1,6 +1,6 @@
-.. image:: _static/pygfx.svg
+.. image:: _static/pygfxdawn.svg
    :class: frontpage-logo
-   :alt: pygfx
+   :alt: pygfxdawn
 
 .. raw:: html
 

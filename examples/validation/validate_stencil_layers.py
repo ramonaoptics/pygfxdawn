@@ -21,9 +21,9 @@ the stencil buffer where it is drawn.
 # sphinx_gallery_pygfx_test = 'compare'
 
 import numpy as np
-import wgpu
-from rendercanvas.auto import RenderCanvas, loop
-import pygfx as gfx
+import wgpudawn as wgpu
+from rendercanvasdawn.auto import RenderCanvas, loop
+import pygfxdawn as gfx
 
 
 canvas = RenderCanvas()

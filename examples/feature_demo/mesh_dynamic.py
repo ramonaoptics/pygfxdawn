@@ -9,7 +9,7 @@ Example showing a Torus knot, dynamically changing what faces are shown.
 # sphinx_gallery_pygfx_test = 'run'
 
 import imageio.v3 as iio
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 im = iio.imread("imageio:bricks.jpg")

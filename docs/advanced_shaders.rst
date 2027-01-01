@@ -24,7 +24,7 @@ The shader must implement a few methods. A typical shader is shown below:
 
 .. code-block:: python
 
-    from pygfx.renderers.wgpu import (
+    from pygfxdawn.renderers.wgpu import (
         register_wgpu_render_function, WorldObjectShader, Binding
     )
 

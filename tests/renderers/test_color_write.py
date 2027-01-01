@@ -2,7 +2,7 @@
 
 import pytest
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 from ..testutils import can_use_wgpu_lib
 

@@ -30,7 +30,7 @@ except NameError:
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'run'
 
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 meshes = gfx.load_mesh(model_dir / "teapot.stl")

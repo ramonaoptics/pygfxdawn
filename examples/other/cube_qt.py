@@ -5,19 +5,19 @@ Simple Cube with Qt
 Example showing a single geometric cube.
 
 Alternatively one can import the Qt library of your choice, and then use
-``from rendercanvas.qt import RenderCanvas`` to get the corresponding canvas class.
+``from rendercanvasdawn.qt import RenderCanvas`` to get the corresponding canvas class.
 """
 
 # sphinx_gallery_pygfx_docs = 'code'
 # sphinx_gallery_pygfx_test = 'off'
 
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
 
 # Select one
-# from rendercanvas.pyqt5 import RenderCanvas
-# from rendercanvas.pyqt6 import RenderCanvas
-from rendercanvas.pyside6 import RenderCanvas, loop
+# from rendercanvasdawn.pyqt5 import RenderCanvas
+# from rendercanvasdawn.pyqt6 import RenderCanvas
+from rendercanvasdawn.pyside6 import RenderCanvas, loop
 
 
 canvas = RenderCanvas()

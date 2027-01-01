@@ -1,6 +1,6 @@
 import pytest
 import httpx
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 BASE_URL = "https://github.com/mikedh/trimesh/raw/main/models"

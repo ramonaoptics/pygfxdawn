@@ -10,11 +10,11 @@ Implementation is based on https://atyuwen.github.io/posts/normal-reconstruction
 # sphinx_gallery_pygfx_docs = 'screenshot'
 # sphinx_gallery_pygfx_test = 'run'
 
-import pygfx as gfx
+import pygfxdawn as gfx
 import numpy as np
 import pylinalg as la
-from rendercanvas.auto import RenderCanvas, loop
-from pygfx.renderers.wgpu import NormalPass
+from rendercanvasdawn.auto import RenderCanvas, loop
+from pygfxdawn.renderers.wgpu import NormalPass
 
 canvas = RenderCanvas(
     size=(800, 600), update_mode="fastest", title="Animations", vsync=False

@@ -5,7 +5,7 @@ Offscreen Rendering
 Example demonstrating off-screen rendering.
 
 This uses wgpu's offscreen canvas to obtain the frames as a numpy array.
-Note that one can also render to a ``pygfx.Texture`` and use that texture to
+Note that one can also render to a ``pygfxdawn.Texture`` and use that texture to
 decorate an object in another scene.
 """
 
@@ -18,9 +18,9 @@ import webbrowser
 
 import imageio.v3 as iio
 import numpy as np
-import pygfx as gfx
+import pygfxdawn as gfx
 import pylinalg as la
-from rendercanvas.offscreen import RenderCanvas
+from rendercanvasdawn.offscreen import RenderCanvas
 
 
 # Create offscreen canvas, renderer and scene

@@ -7,7 +7,7 @@ from pathlib import Path
 
 from pytest import raises
 
-from pygfx.utils.text import _fontfinder
+from pygfxdawn.utils.text import _fontfinder
 
 
 def test_font_file():

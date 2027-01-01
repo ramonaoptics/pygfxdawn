@@ -11,7 +11,7 @@ couple thousand of these in a plane, using a Points object.
 # sphinx_gallery_pygfx_test = 'run'
 
 import numpy as np
-import pygfx as gfx
+import pygfxdawn as gfx
 
 
 # Create image of 'grass' (luminance + alpha)

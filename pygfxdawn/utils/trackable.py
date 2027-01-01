@@ -122,6 +122,10 @@ class TrackContext:
         global_lock.release()
 
 
+_dict_get = dict.get
+_dict_getattribute = dict.__getattribute__
+
+
 class Store(dict):
     """Object to store key-value pairs that are tracked. Each Trackable
     has one such object. Must use attribute access to trigger the tracking
@@ -151,19 +155,14 @@ class Store(dict):
             tracker._track_set((id, key), old_value, new_value)
 
     def __getattribute__(self, key):
-        if key.startswith("__"):
-            return dict.__getattribute__(self, key)
-        value = undefined
-        try:
-            value = self[key]
-            return value
-        except KeyError:
-            return dict.__getattribute__(self, key)
-        finally:
-            if global_context:
-                global_context.tracker._track_get(
-                    self, key, value, global_context.label
-                )
+        value = _dict_get(self, key, undefined)
+        if value is undefined and key.startswith("__"):
+            return _dict_getattribute(self, key)
+        if global_context:
+            global_context.tracker._track_get(self, key, value, global_context.label)
+        if value is undefined:
+            return _dict_getattribute(self, key)
+        return value
 
 
 class PropTracker:

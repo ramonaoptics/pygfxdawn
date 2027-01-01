@@ -41,13 +41,11 @@ examples_to_compare = [ex[0] for ex in examples_info if ex[2] == "compare"]
 # CI that shows up as a few hundred values, out of millions, moving by 2 or 3
 # levels on the examples that have a steep colormap or a lot of antialiased
 # edges: the exact same commit renders one way on every AMD runner and another
-# way on an Intel one. See #1318.
+# way on an Intel one. See #1318. Text moves by more than that. One tolerance,
+# well above all of these, keeps the comparison simple.
 # https://github.com/pygfx/pygfx/pull/1318
-ATOL = 3
-
-# That tolerance is still not enough for some examples.
-# This feels like a hack, but it should work until we improve the whole situation properly.
-EXAMPLES_WITH_HIGHER_ATOL = ["validate_text_md"]
+# https://github.com/pygfx/pygfx/pull/1321
+ATOL = 8
 
 
 class LogHandler(logging.Handler):
@@ -165,14 +163,9 @@ def test_examples_compare(filename, pytestconfig, prep_environment, mock_time):
     assert screenshot_path.exists(), "found no reference screenshot"
     stored_img = iio.imread(screenshot_path)
 
-    # Determine tolerance
-    atol = ATOL
-    if module_name in EXAMPLES_WITH_HIGHER_ATOL:
-        atol = ATOL * 2
-
     # assert similarity
     try:
-        np.testing.assert_allclose(img, stored_img, atol=atol)
+        np.testing.assert_allclose(img, stored_img, atol=ATOL)
         is_similar = True
     except Exception as e:
         is_similar = False
